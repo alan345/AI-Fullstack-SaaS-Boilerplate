@@ -6,7 +6,7 @@ const openai = new OpenAI({
 
 export const streamOpenAI = async function* (question: string): AsyncGenerator<string> {
   const stream = await openai.chat.completions.create({
-    model: "gpt-4o-mini",
+    model: "gpt-6-luna",
     messages: [{ role: "user", content: question }],
     stream: true,
   })
